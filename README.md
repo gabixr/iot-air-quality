@@ -77,6 +77,3 @@ iot-air-quality/
 | PM2.5 | > 35 µg/m³ | EPA, 2014 |
 | PM10 | > 50 µg/m³ | EPA, 2014 |
 
-## Licença
-
-MIT License — uso livre para fins educacionais e de pesquisa.
